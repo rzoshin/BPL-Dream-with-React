@@ -1,0 +1,82 @@
+[
+  {
+    "playerimg": "https://i.ibb.co.com/VWrNmYcd/gettyimages-2200264207-612x612.jpg",
+    "player_name": "Virat Kohli",
+    "player_country": "India",
+    "player_type": "Batsman",
+    "rating": 95,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm medium",
+    "price": 2000000
+  },
+  {
+    "playerimg": "https://i.ibb.co.com/QFcq6H5L/gettyimages-2155759662-612x612.jpg",
+    "player_name": "Babar Azam",
+    "player_country": "Pakistan",
+    "player_type": "Batsman",
+    "rating": 93,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm offbreak",
+    "price": 1800000
+  },
+  {
+    "playerimg": "https://i.ibb.co.com/mF6j9nrV/gettyimages-2214954120-612x612.jpg",
+    "player_name": "Ben Stokes",
+    "player_country": "England",
+    "player_type": "All-rounder",
+    "rating": 92,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Right-arm fast-medium",
+    "price": 2200000
+  },
+  {
+    "playerimg": "https://i.ibb.co.com/rGyxgd9X/gettyimages-1711546167-612x612.jpg",
+    "player_name": "Shakib Al Hasan",
+    "player_country": "Bangladesh",
+    "player_type": "All-rounder",
+    "rating": 94,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Left-arm orthodox",
+    "price": 2100000
+  },
+  {
+    "playerimg": "https://i.ibb.co.com/d0WhXJxT/david-warner-8689228-1280.jpg",
+    "player_name": "David Warner",
+    "player_country": "Australia",
+    "player_type": "Batsman",
+    "rating": 90,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Right-arm legbreak",
+    "price": 1700000
+  },
+  {
+    "playerimg": "https://i.ibb.co.com/3yt3P5rP/gettyimages-2155156903-612x612.jpg",
+    "player_name": "Rashid Khan",
+    "player_country": "Afghanistan",
+    "player_type": "Bowler",
+    "rating": 91,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm legbreak",
+    "price": 1900000
+  },
+  {
+    "playerimg": "https://i.ibb.co.com/jkx3sgHw/gettyimages-1711506534-612x612.jpg",
+    "player_name": "Trent Boult",
+    "player_country": "New Zealand",
+    "player_type": "Bowler",
+    "rating": 89,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Left-arm fast-medium",
+    "price": 1600000
+  },
+  {
+    "playerimg": "https://i.ibb.co.com/5X3FWmFP/dukockheadshot-min.jpg",
+    "player_name": "Quinton de Kock",
+    "player_country": "South Africa",
+    "player_type": "Wicketkeeper-Batsman",
+    "rating": 88,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "None",
+    "price": 1500000
+  }
+]
