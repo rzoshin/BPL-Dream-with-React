@@ -1,4 +1,4 @@
-import './Banner.css';
+import '../../../styles/Banner.css';
 import bgShadow from '../../../assets/bg-shadow.png';
 import bannerImg from '../../../assets/banner-main.png'
 

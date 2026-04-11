@@ -3,6 +3,7 @@ import "./App.css";
 import Banner from "./components/homepage/banner/Banner";
 import Players from "./components/homepage/players/Players";
 import Navbar from "./components/navbar/Navbar";
+import Subscribe from "./components/homepage/subscription/Subscribe";
 
 // Data
 const fetchPlayer = async () => {
@@ -20,6 +21,7 @@ function App() {
         <Suspense fallback={<span className="loading loading-dots loading-xl"></span>}>
           <Players playersPromise={playersPromise} setCoin={setCoin} coin={coin}/>
         </Suspense>
+        <Subscribe></Subscribe>
         
       </header>
     </div>

@@ -2,8 +2,9 @@ import { FaUser } from "react-icons/fa";
 import { FaFlag } from "react-icons/fa6";
 import '../../styles/Card.css'
 import { useState } from "react";
+import { toast } from "react-toastify";
 
-const Card = ({player, setCoin, coin}) => {
+const Card = ({player, setCoin, coin, selectedPlayers, setSelectedPlayers}) => {
   const [isSelected, setSelected] = useState(false);
   const handleSelected = () => 
     {
@@ -11,15 +12,15 @@ const Card = ({player, setCoin, coin}) => {
     if (newCoin >= 0) {
       setCoin(`${coin - player.price}`);
       setSelected(!isSelected);
+      setSelectedPlayers([...selectedPlayers, player]);
       }
       else 
         {
-        alert("You don't have enough coins to select this player.");
+        toast.error("You don't have enough coins to select this player.");
         return;
         }
-        alert(`${player.player_name} has been selected!`); 
+        toast.success(`${player.player_name} has been selected!`); 
     }
-    
   return (
     <div>
       <div className="card bg-base-100 border border-[#131313]/30 flex-column p-6 rounded-2xl">
